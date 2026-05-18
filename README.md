@@ -1,4 +1,5 @@
 # 🚀 Code-Front: Git to AWS Deployment Pipeline
+# AWS 연동 예정
 
 > Git에 코드를 모아 AWS에 자동으로 배포하는 CI/CD 파이프라인 프로젝트
 
